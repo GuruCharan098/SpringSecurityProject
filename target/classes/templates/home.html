@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html  xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Home Page</title>
+<style type="text/css">
+       body{
+           font-family:Arial;
+           background : #eef2ff;
+           text-align : center;
+           padding-top : 100px;
+       }
+       
+     .box{
+        width :500px;
+        margin:auto;
+        background : white;
+        padding : 40px;
+        border-radius:15px;
+        box-shadow : 0px 0px 10px gray;
+       }
+       
+       a{
+         text-decoration : none;
+         color:red;
+         font-size:20px;
+       }
+</style>
+</head>
+<body>
+   <div class="box">
+      <h1>Welcome to Spring Security....!</h1>
+      
+      <h2>Login Successful....</h2>
+      
+      <p>This page is secured using Spring Security.</p>
+      
+      <a th:href="@{/login}">LogOut</a>
+   </div>
+   
+</body>
+</html>
